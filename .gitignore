@@ -1,0 +1,10 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Environment variables (NEVER upload your API keys!)
+.env
+jarvis_env/
+
+# Personal data
+jarvis_memory.json
