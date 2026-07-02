@@ -1,13 +1,17 @@
 import os
 import sys
-from test_openai import client  # Reusing your working OpenAI client connection
-# Import your custom action modules
-# from actions import app_control, system_control, web_search
+from dotenv import load_dotenv
+from openai import OpenAI
+
+# Load the secret keys from the .env file
+load_dotenv()
+
+# Initialize the OpenAI client directly
+api_key = os.getenv("OPENAI_API_KEY")
+client = OpenAI(api_key=api_key)
 
 def process_command(command):
     print(f"Processing command: {command}")
-    # This is where your routing logic will live!
-    # e.g., if "open youtube" in command: actions.app_control.open_youtube()
     
     # Send to OpenAI for intelligent response
     try:
@@ -23,7 +27,7 @@ def process_command(command):
 def main():
     print("🤖 Jarvis System Initialized...")
     
-    # For now, a simple text-based loop so recruiters see the entry point
+    # Text-based master loop
     while True:
         try:
             user_input = input("\nYou: ")
