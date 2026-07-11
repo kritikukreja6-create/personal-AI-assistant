@@ -5,7 +5,7 @@
 ![macOS](https://img.shields.io/badge/mac%20os-000000?style=for-the-badge&logo=macos&logoColor=F0F0F0)
 
 ## 📌 Overview
-Jarvis is a robust automation project designed to [insert main purpose, e.g., streamline repetitive tasks, manage desktop operations, process data inputs]. Built with a focus on seamless API integration and efficient script execution, this system acts as a centralized hub for automated workflows.
+Jarvis is a robust automation project designed to [  e.g., streamline repetitive tasks, manage desktop operations, process data inputs]. Built with a focus on seamless API integration and efficient script execution, this system acts as a centralized hub for automated workflows.
 
 ## ✨ Key Features
 * **Feature 1:** [e.g., Voice-activated command processing using X library]
